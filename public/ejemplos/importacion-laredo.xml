@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" xmlns:cartaporte31="http://www.sat.gob.mx/CartaPorte31" Version="4.0" Serie="FL" Folio="2214" Fecha="2026-12-17T08:15:00" SubTotal="32000.00" Moneda="MXN" Total="35840.00" TipoDeComprobante="I" Exportacion="01" MetodoPago="PPD" FormaPago="99" LugarExpedicion="88000">
+  <cfdi:Emisor Rfc="EKU9003173C9" Nombre="ESCUELA KEMPER URGATE" RegimenFiscal="601"/>
+  <cfdi:Receptor Rfc="URE180429TM6" Nombre="UNIVERSIDAD ROBOTICA ESPAÑOLA" DomicilioFiscalReceptor="86991" RegimenFiscalReceptor="601" UsoCFDI="G03"/>
+  <cfdi:Conceptos>
+    <cfdi:Concepto ClaveProdServ="78101802" Cantidad="1" ClaveUnidad="E48" Unidad="Servicio" Descripcion="Flete internacional Laredo, Texas a Monterrey" ValorUnitario="32000.00" Importe="32000.00" ObjetoImp="02">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Base="32000.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="5120.00"/>
+        </cfdi:Traslados>
+        <cfdi:Retenciones>
+          <cfdi:Retencion Base="32000.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.040000" Importe="1280.00"/>
+        </cfdi:Retenciones>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+  </cfdi:Conceptos>
+  <cfdi:Impuestos TotalImpuestosRetenidos="1280.00" TotalImpuestosTrasladados="5120.00">
+    <cfdi:Retenciones>
+      <cfdi:Retencion Impuesto="002" Importe="1280.00"/>
+    </cfdi:Retenciones>
+    <cfdi:Traslados>
+      <cfdi:Traslado Base="32000.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="5120.00"/>
+    </cfdi:Traslados>
+  </cfdi:Impuestos>
+  <cfdi:Complemento>
+    <cartaporte31:CartaPorte Version="3.1" IdCCP="CCC51D0E-2F3A-4B6C-9D7E-8F9A0B1C2D3E" TranspInternac="Sí" EntradaSalidaMerc="Entrada" PaisOrigenDestino="USA" ViaEntradaSalida="01" TotalDistRec="250">
+      <cartaporte31:RegimenesAduaneros>
+        <cartaporte31:RegimenAduaneroCCP RegimenAduanero="IMD"/>
+      </cartaporte31:RegimenesAduaneros>
+      <cartaporte31:Ubicaciones>
+        <cartaporte31:Ubicacion TipoUbicacion="Origen" IDUbicacion="OR000001" RFCRemitenteDestinatario="XEXX010101000" NombreRemitenteDestinatario="Border Supply Co." NumRegIdTrib="741852963" ResidenciaFiscal="USA" FechaHoraSalidaLlegada="2026-12-17T07:00:00">
+          <cartaporte31:Domicilio Calle="Mines Road" NumeroExterior="9400" Estado="TX" Pais="USA" CodigoPostal="78045"/>
+        </cartaporte31:Ubicacion>
+        <cartaporte31:Ubicacion TipoUbicacion="Destino" IDUbicacion="DE000001" RFCRemitenteDestinatario="URE180429TM6" NombreRemitenteDestinatario="UNIVERSIDAD ROBOTICA ESPAÑOLA" FechaHoraSalidaLlegada="2026-12-17T14:00:00" DistanciaRecorrida="250">
+          <cartaporte31:Domicilio Calle="Avenida Industrial" NumeroExterior="400" Municipio="039" Estado="NLE" Pais="MEX" CodigoPostal="64000"/>
+        </cartaporte31:Ubicacion>
+      </cartaporte31:Ubicaciones>
+      <cartaporte31:Mercancias PesoBrutoTotal="12500" UnidadPeso="KGM" NumTotalMercancias="1">
+        <cartaporte31:Mercancia BienesTransp="31162800" Descripcion="Herrajes metálicos surtidos" Cantidad="500" ClaveUnidad="XBX" PesoEnKg="12500" TipoMateria="03">
+          <cartaporte31:DocumentacionAduanera TipoDocumento="01" NumPedimento="26  24  3954  6000123" RFCImpo="URE180429TM6"/>
+        </cartaporte31:Mercancia>
+        <cartaporte31:Autotransporte PermSCT="TPAF01" NumPermisoSCT="2803TAM0011209">
+          <cartaporte31:IdentificacionVehicular ConfigVehicular="T3S2" PesoBrutoVehicular="41.5" PlacaVM="72AK3M8" AnioModeloVM="2023"/>
+          <cartaporte31:Seguros AseguraRespCivil="Aseguradora del Golfo" PolizaRespCivil="GOL-55120"/>
+          <cartaporte31:Remolques>
+            <cartaporte31:Remolque SubTipoRem="CTR004" Placa="3TR9921"/>
+          </cartaporte31:Remolques>
+        </cartaporte31:Autotransporte>
+      </cartaporte31:Mercancias>
+      <cartaporte31:FiguraTransporte>
+        <cartaporte31:TiposFigura TipoFigura="01" RFCFigura="RAFL790122KJ8" NumLicencia="TAM0098123" NombreFigura="Luis Ramírez Flores"/>
+      </cartaporte31:FiguraTransporte>
+    </cartaporte31:CartaPorte>
+  </cfdi:Complemento>
+</cfdi:Comprobante>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" xmlns:cartaporte31="http://www.sat.gob.mx/CartaPorte31" Version="4.0" Serie="FL" Folio="2210" Fecha="2026-12-16T09:00:00" SubTotal="18500.00" Moneda="MXN" Total="19980.00" TipoDeComprobante="I" Exportacion="01" MetodoPago="PUE" FormaPago="03" LugarExpedicion="88000">
+  <cfdi:Emisor Rfc="EKU9003173C9" Nombre="ESCUELA KEMPER URGATE" RegimenFiscal="601"/>
+  <cfdi:Receptor Rfc="URE180429TM6" Nombre="UNIVERSIDAD ROBOTICA ESPAÑOLA" DomicilioFiscalReceptor="86991" RegimenFiscalReceptor="601" UsoCFDI="G03"/>
+  <cfdi:Conceptos>
+    <cfdi:Concepto ClaveProdServ="78101802" Cantidad="1" ClaveUnidad="E48" Unidad="Servicio" Descripcion="Flete Nuevo Laredo a Monterrey" ValorUnitario="18500.00" Importe="18500.00" ObjetoImp="02">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Base="18500.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="2960.00"/>
+        </cfdi:Traslados>
+        <cfdi:Retenciones>
+          <cfdi:Retencion Base="18500.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.040000" Importe="740.00"/>
+        </cfdi:Retenciones>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+  </cfdi:Conceptos>
+  <cfdi:Impuestos TotalImpuestosRetenidos="740.00" TotalImpuestosTrasladados="2960.00">
+    <cfdi:Retenciones>
+      <cfdi:Retencion Impuesto="002" Importe="740.00"/>
+    </cfdi:Retenciones>
+    <cfdi:Traslados>
+      <cfdi:Traslado Base="18500.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="2960.00"/>
+    </cfdi:Traslados>
+  </cfdi:Impuestos>
+  <cfdi:Complemento>
+    <cartaporte31:CartaPorte Version="3.1" IdCCP="CCC7F3E2-9A1B-4C5D-8E6F-1A2B3C4D5E6F" TranspInternac="Si" TotalDistRec="240">
+      <cartaporte31:Ubicaciones>
+        <cartaporte31:Ubicacion TipoUbicacion="Origen" IDUbicacion="OR000001" RFCRemitenteDestinatario="URE180429TM6" FechaHoraSalidaLlegada="2026-12-16T10:00:00" DistanciaRecorrida="10">
+          <cartaporte31:Domicilio Calle="Carretera Nacional" NumeroExterior="Km 12" Municipio="027" Estado="TAM" Pais="MEX" CodigoPostal="88000"/>
+        </cartaporte31:Ubicacion>
+        <cartaporte31:Ubicacion TipoUbicacion="Destino" IDUbicacion="DE000001" RFCRemitenteDestinatario="URE180429TM6" FechaHoraSalidaLlegada="2026-12-16T13:30:00" DistanciaRecorrida="225">
+          <cartaporte31:Domicilio Calle="Avenida Industrial" NumeroExterior="400" Municipio="039" Estado="Nuevo León" Pais="MEX" CodigoPostal="64000"/>
+        </cartaporte31:Ubicacion>
+      </cartaporte31:Ubicaciones>
+      <cartaporte31:Mercancias PesoBrutoTotal="9800" UnidadPeso="KGM" NumTotalMercancias="3">
+        <cartaporte31:Mercancia BienesTransp="12352104" Descripcion="Alcohol etílico en tambores de 200 litros" Cantidad="40" ClaveUnidad="XBA" PesoEnKg="6400"/>
+        <cartaporte31:Mercancia BienesTransp="31162800" Descripcion="Herrajes metálicos surtidos" Cantidad="120" ClaveUnidad="XBX" PesoEnKg="3150.5"/>
+        <cartaporte31:Autotransporte PermSCT="TPAF01" NumPermisoSCT="2803TAM0011209">
+          <cartaporte31:IdentificacionVehicular ConfigVehicular="C2" PesoBrutoVehicular="17" PlacaVM="AB-123" AnioModeloVM="2019"/>
+          <cartaporte31:Seguros AseguraRespCivil="Aseguradora del Golfo" PolizaRespCivil="GOL-55120"/>
+          <cartaporte31:Remolques>
+            <cartaporte31:Remolque SubTipoRem="CTR004" Placa="9XK22B1"/>
+          </cartaporte31:Remolques>
+        </cartaporte31:Autotransporte>
+      </cartaporte31:Mercancias>
+      <cartaporte31:FiguraTransporte>
+        <cartaporte31:TiposFigura TipoFigura="01" RFCFigura="RAFL790122KJ8" NombreFigura="Luis Ramírez Flores"/>
+      </cartaporte31:FiguraTransporte>
+    </cartaporte31:CartaPorte>
+  </cfdi:Complemento>
+</cfdi:Comprobante>

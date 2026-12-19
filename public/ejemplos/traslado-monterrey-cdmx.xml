@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" xmlns:cartaporte31="http://www.sat.gob.mx/CartaPorte31" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sat.gob.mx/cfd/4 http://www.sat.gob.mx/sitio_internet/cfd/4/cfdv40.xsd http://www.sat.gob.mx/CartaPorte31 http://www.sat.gob.mx/sitio_internet/cfd/CartaPorte/CartaPorte31.xsd" Version="4.0" Serie="TR" Folio="1042" Fecha="2026-12-15T06:10:00" SubTotal="0" Moneda="XXX" Total="0" TipoDeComprobante="T" Exportacion="01" LugarExpedicion="64000">
+  <cfdi:Emisor Rfc="EKU9003173C9" Nombre="ESCUELA KEMPER URGATE" RegimenFiscal="601"/>
+  <cfdi:Receptor Rfc="EKU9003173C9" Nombre="ESCUELA KEMPER URGATE" DomicilioFiscalReceptor="64000" RegimenFiscalReceptor="601" UsoCFDI="S01"/>
+  <cfdi:Conceptos>
+    <cfdi:Concepto ClaveProdServ="43211507" Cantidad="40" ClaveUnidad="H87" Unidad="Pieza" Descripcion="Computadora de escritorio" ValorUnitario="0" Importe="0" ObjetoImp="01"/>
+    <cfdi:Concepto ClaveProdServ="43211503" Cantidad="60" ClaveUnidad="H87" Unidad="Pieza" Descripcion="Computadora portátil" ValorUnitario="0" Importe="0" ObjetoImp="01"/>
+  </cfdi:Conceptos>
+  <cfdi:Complemento>
+    <cartaporte31:CartaPorte Version="3.1" IdCCP="CCC0A1B2-3C4D-4E5F-8A9B-0C1D2E3F4A5B" TranspInternac="No" TotalDistRec="875">
+      <cartaporte31:Ubicaciones>
+        <cartaporte31:Ubicacion TipoUbicacion="Origen" IDUbicacion="OR000001" RFCRemitenteDestinatario="EKU9003173C9" NombreRemitenteDestinatario="ESCUELA KEMPER URGATE" FechaHoraSalidaLlegada="2026-12-15T06:30:00">
+          <cartaporte31:Domicilio Calle="Avenida Constitución" NumeroExterior="1500" Municipio="039" Estado="NLE" Pais="MEX" CodigoPostal="64000"/>
+        </cartaporte31:Ubicacion>
+        <cartaporte31:Ubicacion TipoUbicacion="Destino" IDUbicacion="DE000001" RFCRemitenteDestinatario="EKU9003173C9" NombreRemitenteDestinatario="ESCUELA KEMPER URGATE" FechaHoraSalidaLlegada="2026-12-15T15:40:00" DistanciaRecorrida="660">
+          <cartaporte31:Domicilio Calle="Avenida Universidad" NumeroExterior="210" Municipio="014" Estado="QUE" Pais="MEX" CodigoPostal="76000"/>
+        </cartaporte31:Ubicacion>
+        <cartaporte31:Ubicacion TipoUbicacion="Destino" IDUbicacion="DE000002" RFCRemitenteDestinatario="EKU9003173C9" NombreRemitenteDestinatario="ESCUELA KEMPER URGATE" FechaHoraSalidaLlegada="2026-12-15T19:20:00" DistanciaRecorrida="215">
+          <cartaporte31:Domicilio Calle="Avenida Juárez" NumeroExterior="88" Municipio="015" Estado="CMX" Pais="MEX" CodigoPostal="06000"/>
+        </cartaporte31:Ubicacion>
+      </cartaporte31:Ubicaciones>
+      <cartaporte31:Mercancias PesoBrutoTotal="720" UnidadPeso="KGM" NumTotalMercancias="2">
+        <cartaporte31:Mercancia BienesTransp="43211507" Descripcion="Computadora de escritorio en caja" Cantidad="40" ClaveUnidad="H87" Unidad="Pieza" PesoEnKg="480">
+          <cartaporte31:CantidadTransporta Cantidad="25" IDOrigen="OR000001" IDDestino="DE000001"/>
+          <cartaporte31:CantidadTransporta Cantidad="15" IDOrigen="OR000001" IDDestino="DE000002"/>
+        </cartaporte31:Mercancia>
+        <cartaporte31:Mercancia BienesTransp="43211503" Descripcion="Computadora portátil en caja" Cantidad="60" ClaveUnidad="H87" Unidad="Pieza" PesoEnKg="240">
+          <cartaporte31:CantidadTransporta Cantidad="60" IDOrigen="OR000001" IDDestino="DE000002"/>
+        </cartaporte31:Mercancia>
+        <cartaporte31:Autotransporte PermSCT="TPAF02" NumPermisoSCT="1902NLE0045821">
+          <cartaporte31:IdentificacionVehicular ConfigVehicular="T3S2" PesoBrutoVehicular="41.5" PlacaVM="45AB9KL" AnioModeloVM="2022"/>
+          <cartaporte31:Seguros AseguraRespCivil="Aseguradora del Norte" PolizaRespCivil="RC-778899"/>
+          <cartaporte31:Remolques>
+            <cartaporte31:Remolque SubTipoRem="CTR004" Placa="8AB1C2D"/>
+          </cartaporte31:Remolques>
+        </cartaporte31:Autotransporte>
+      </cartaporte31:Mercancias>
+      <cartaporte31:FiguraTransporte>
+        <cartaporte31:TiposFigura TipoFigura="01" RFCFigura="MOGA850315HB2" NumLicencia="NLE0045821" NombreFigura="Arturo Montes Garza"/>
+      </cartaporte31:FiguraTransporte>
+    </cartaporte31:CartaPorte>
+  </cfdi:Complemento>
+</cfdi:Comprobante>
