@@ -1,3 +1,5 @@
+<img src="public/favicon.svg" width="72" height="72" alt="">
+
 # Porte
 
 **Encuentra los errores de tu carta porte antes que el PAC.** Porte revisa CFDI con complemento Carta Porte 3.1. Usa el esquema, los catálogos y la matriz de errores que publica el SAT, y te dice qué falla, en qué nodo y con qué código de regla.
